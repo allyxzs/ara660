@@ -1,0 +1,36 @@
+{
+  "documentos": [
+    {
+      "nome": "nota-fiscal-papelaria.txt",
+      "texto": "NOTA FISCAL ELETRÔNICA - DANFE. Emitente: Papelaria Horizonte Ltda, CNPJ 12.345.678/0001-90. Destinatário: Escritório Alfa. Natureza da operação: venda de mercadorias. CFOP 5102. ICMS destacado. Chave de acesso 3526 1215 1234 5678 0001 9055 0010 0001 2345 6789 0123. Valor total da nota: R$ 1.284,90. Data de emissão: 02/12/2026."
+    },
+    {
+      "nome": "contrato-prestacao-servicos.txt",
+      "texto": "CONTRATO DE PRESTAÇÃO DE SERVIÇOS. Pelo presente instrumento, CONTRATANTE e CONTRATADA celebram o objeto do contrato: manutenção mensal. Cláusula primeira: vigência de 12 meses. Cláusula segunda: rescisão com aviso de 30 dias. Foro da comarca da capital. As partes assinam com duas testemunhas. Valor mensal: R$ 2.500,00. Data: 01/12/2026. CPF do representante: 123.456.789-09."
+    },
+    {
+      "nome": "recibo-aluguel-dezembro.txt",
+      "texto": "RECIBO. Recebi de Marina Costa a importância de R$ 1.800,00, referente ao pagamento do aluguel de dezembro. Dou plena quitação do valor recebido. São Paulo, 05/12/2026."
+    },
+    {
+      "nome": "boleto-condominio.txt",
+      "texto": "BOLETO BANCÁRIO. Beneficiário: Condomínio Vista Alegre. Pagador: unidade 42. Nosso número: 12345678-9. Linha digitável: 23793.38128 60007.827136 95000.063305 9 10170000018000. Código de barras abaixo. Vencimento: 10/12/2026. Valor do documento: R$ 842,37. Multa após o vencimento e juros de mora de 1% ao mês."
+    },
+    {
+      "nome": "nota-servico-consultoria.txt",
+      "texto": "NOTA FISCAL DE SERVIÇOS ELETRÔNICA. Prestador: Consultoria Prisma. Tomador: Loja Central. Discriminação dos serviços: análise de estoque. ISS retido. Valor total da nota: R$ 3.200,00. Emissão: 03/12/2026. CNPJ do prestador: 98.765.432/0001-10."
+    },
+    {
+      "nome": "boleto-energia.txt",
+      "texto": "Conta de energia elétrica, boleto para pagamento. Beneficiário: Distribuidora Luz do Vale. Pagador: residência. Linha digitável: 83640000002 1 34800138000 2 12345678901 3 23456789012 4. Código de barras abaixo. Vencimento: 15/12/2026. Valor do documento: R$ 213,48."
+    },
+    {
+      "nome": "convite-oficina.txt",
+      "texto": "Prezada equipe, convidamos vocês para a oficina de organização de arquivos na próxima sexta-feira, às 14h, na sala de reuniões. Tragam caderno e caneta. Haverá café e bolo de cenoura. Confirmem presença respondendo a esta mensagem. Abraços, Comissão de Cultura."
+    },
+    {
+      "nome": "documento-escaneado-08.txt",
+      "texto": "RECIBO E CONTRATO. Recebi de Paulo Ribeiro a importância de R$ 900,00 referente ao pagamento da primeira parcela. As partes assinam este contrato, com cláusula de vigência de seis meses e foro da capital. Data: 06/12/2026."
+    }
+  ]
+}
